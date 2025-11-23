@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Segunda Vuelta Chile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Simulador Segunda Vuelta</h1>
+        </header>
+
+        <section class="scoreboard">
+            <div class="candidate jara">
+                <div class="candidate-info">
+                    <h2>Jeannette Jara</h2>
+                </div>
+                <div class="percentage" id="jara-percent">0%</div>
+                <div class="votes" id="jara-votes">0 votos</div>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="candidate kast">
+                <div class="candidate-info">
+                    <h2>José Antonio Kast</h2>
+                </div>
+                <div class="percentage" id="kast-percent">0%</div>
+                <div class="votes" id="kast-votes">0 votos</div>
+            </div>
+        </section>
+
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="main-progress"></div>
+        </div>
+
+        <section class="sliders-container">
+            <h3>Redistribución de Votos</h3>
+            <p class="instruction">Desliza para asignar votos a Jara o Kast</p>
+
+            <div id="sliders-list">
+                <!-- Sliders will be injected here by JS -->
+            </div>
+        </section>
+
+        <footer>
+            <p>Datos basados en resultados de primera vuelta.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
